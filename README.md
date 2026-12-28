@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://code2city.pages.dev/"><img src="assets/b-play.png" height="40" alt="Play in your browser"></a>
+  <a href="https://code2city-project.pages.dev/"><img src="assets/b-site.png" height="40" alt="Project website"></a>
   <a href="docs/CONTRIBUTING.md"><img src="assets/b-build.png" height="40" alt="Build with us"></a>
   <a href="https://github.com/UrbanSphereLab/Code2City/discussions"><img src="assets/b-talk.png" height="40" alt="Discussions"></a>
   <a href="docs/README_zh.md"><img src="assets/b-lang.png" height="40" alt="简体中文"></a>

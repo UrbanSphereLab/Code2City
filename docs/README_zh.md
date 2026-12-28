@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://code2city.pages.dev/"><img src="../assets/b-play.png" height="40" alt="开始游戏"></a>
+  <a href="https://code2city-project.pages.dev/zh"><img src="../assets/b-site.png" height="40" alt="项目官网"></a>
   <a href="CONTRIBUTING_zh.md"><img src="../assets/b-build.png" height="40" alt="参与共创"></a>
   <a href="https://github.com/UrbanSphereLab/Code2City/discussions"><img src="../assets/b-talk.png" height="40" alt="讨论区"></a>
   <a href="../README.md"><img src="../assets/b-lang_zh.png" height="40" alt="English"></a>
