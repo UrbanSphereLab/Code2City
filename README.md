@@ -13,7 +13,7 @@ Building a convincing 3D city usually takes a great deal of manual work, and onc
 
 **Code2City takes a different approach: it writes the city as code.** Starting from open map data, coding agents write the programs that generate a whole district. Run them, and real streets, buildings and people appear in your browser, ready to explore. To our knowledge, Code2City is the first complete system with which coding agents write explorable real-world cities.
 
-https://github.com/user-attachments/assets/b3e86511-709e-453c-a657-673b5ee510e8
+https://github.com/user-attachments/assets/94a07ba6-bb9b-43ae-8e2a-d8f333e8ce4c
 
 <p align="center"><sub>The film in full quality: <a href="https://github.com/UrbanSphereLab/Code2City/raw/main/assets/code2city-film.mp4">download</a></sub></p>
 
