@@ -1,0 +1,32 @@
+name: "🌱 A version of your own / 自己的版本"
+description: "For a study, a class, another audience, a new game / 用于研究、教学、其他人群或新的游戏"
+title: "[Version] "
+labels: ["proposal", "extended version"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping Code2City grow. English or Chinese, both are welcome. 欢迎参与，中英文均可填写。\n\n[Guide](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions.md) · [指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions_zh.md)"
+  - type: textarea
+    id: purpose
+    attributes:
+      label: "What is it for, and for whom? / 用来做什么，给谁用？"
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: "What stays, what changes? / 哪些不变，哪些要改？"
+    validations:
+      required: true
+  - type: textarea
+    id: needs
+    attributes:
+      label: "What would you need from us? / 需要我们提供什么？"
+    validations:
+      required: false
+  - type: textarea
+    id: bring
+    attributes:
+      label: "What can you bring? / 你能投入什么？"
+    validations:
+      required: false

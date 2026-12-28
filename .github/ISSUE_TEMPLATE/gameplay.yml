@@ -1,0 +1,42 @@
+name: "🎮 A way to play / 新玩法"
+description: "Something new to do, or a new way to get about / 一件可以做的事，或一种出行方式"
+title: "[Play] "
+labels: ["proposal", "gameplay"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping Code2City grow. English or Chinese, both are welcome. 欢迎参与，中英文均可填写。\n\n[Guide](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/gameplay.md) · [指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/gameplay_zh.md)"
+  - type: input
+    id: idea
+    attributes:
+      label: "The idea in one sentence / 用一句话说明"
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: "Tell it as a small story / 讲成一个小故事"
+      description: "What do you do first, what then, when is it done? / 先做什么，再做什么，怎样算完成？"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: "Where does it happen? / 发生在哪里？"
+      description: "One city, or any / 某一座城市，或任何城市都可以"
+    validations:
+      required: false
+  - type: textarea
+    id: more
+    attributes:
+      label: "Anything else / 其他"
+      description: "What can go wrong, similar games you like, sketches / 可能出的岔子、你喜欢的类似游戏、草图"
+    validations:
+      required: false
+  - type: checkboxes
+    id: own
+    attributes:
+      label: "Before you send it / 提交之前"
+      options:
+        - label: "What I send is my own work or openly licensed, and I name the sources. / 所提交的内容是我自己的作品，或带有开放许可，并已注明来源。"
+        - label: "It shows no recognisable people and no company logos. / 其中没有可辨认的真人和公司标志。"

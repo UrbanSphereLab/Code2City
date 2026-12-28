@@ -1,0 +1,42 @@
+name: "🧭 A city task / 城市任务"
+description: "An errand for people and AI agents / 给人和 AI 智能体的一件差事"
+title: "[Task] "
+labels: ["proposal", "task"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping Code2City grow. English or Chinese, both are welcome. 欢迎参与，中英文均可填写。\n\n[Guide](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/city-tasks.md) · [指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/city-tasks_zh.md)"
+  - type: textarea
+    id: goal
+    attributes:
+      label: "The goal / 目标"
+      description: "One or two sentences, as you would tell a friend / 一两句话，像托朋友办事那样说"
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: "Where does it start? / 从哪里开始？"
+      placeholder: "London, in front of the British Museum"
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: "How can one tell that it worked? / 怎样算完成？"
+      description: "Something that can be checked / 需要能够核对"
+    validations:
+      required: true
+  - type: textarea
+    id: skills
+    attributes:
+      label: "What does it call for? / 考验哪些能力？"
+      description: "Reading signs, finding the way, remembering, asking, planning … / 看招牌、认路、记忆、问人、规划……"
+    validations:
+      required: false
+  - type: textarea
+    id: elsewhere
+    attributes:
+      label: "How would it look in another city? / 换一座城市会怎样？"
+    validations:
+      required: false

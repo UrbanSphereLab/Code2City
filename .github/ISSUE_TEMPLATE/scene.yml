@@ -1,0 +1,39 @@
+name: "🏮 A scene or a place / 场景或地点"
+description: "A room, a market, a festival, a time of day, a weather / 房间、集市、节庆、时辰或天气"
+title: "[Scene] "
+labels: ["proposal", "scene"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping Code2City grow. English or Chinese, both are welcome. 欢迎参与，中英文均可填写。\n\n[Guide](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/scenes.md) · [指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/scenes_zh.md)"
+  - type: input
+    id: where
+    attributes:
+      label: "Where is it? / 在哪里？"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is there, and who? / 那里有什么，有谁？"
+    validations:
+      required: true
+  - type: textarea
+    id: do
+    attributes:
+      label: "What can you do there? / 可以在那里做什么？"
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: "Your own photographs or sketches / 自己拍的照片或草图"
+    validations:
+      required: false
+  - type: checkboxes
+    id: own
+    attributes:
+      label: "Before you send it / 提交之前"
+      options:
+        - label: "What I send is my own work or openly licensed, and I name the sources. / 所提交的内容是我自己的作品，或带有开放许可，并已注明来源。"
+        - label: "It shows no recognisable people and no company logos. / 其中没有可辨认的真人和公司标志。"

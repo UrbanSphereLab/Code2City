@@ -1,0 +1,51 @@
+name: "🏙️ A new city / 新城市"
+description: "Propose a district that should come next / 提议下一个街区"
+title: "[City] "
+labels: ["proposal", "city"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping Code2City grow. English or Chinese, both are welcome. 欢迎参与，中英文均可填写。\n\n[Guide](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/new-city.md) · [指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/new-city_zh.md)"
+  - type: input
+    id: place
+    attributes:
+      label: "City and district / 城市和街区"
+      placeholder: "Lisbon, Alfama"
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: "Where on the map / 地图位置"
+      description: "A link to the area on OpenStreetMap / 该区域的 OpenStreetMap 链接"
+    validations:
+      required: false
+  - type: textarea
+    id: why
+    attributes:
+      label: "What makes it worth exploring? / 为什么值得探索？"
+    validations:
+      required: true
+  - type: textarea
+    id: local
+    attributes:
+      label: "What would a local miss at once? / 少了什么，当地人会马上发现？"
+      description: "Shops, habits, sounds, plants, street furniture / 店铺、习惯、声音、植物、街道设施"
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: "Open data you know of / 你知道的开放数据"
+      description: "Streets, buildings, heights, terrain, trees, with links and licences / 街道、建筑、高度、地形、树木，请附链接和许可"
+    validations:
+      required: false
+  - type: checkboxes
+    id: help
+    attributes:
+      label: "What would you like to do? / 你愿意做什么？"
+      options:
+        - label: "Gather open data / 收集开放数据"
+        - label: "Answer questions as a local / 以当地人的身份回答问题"
+        - label: "Look over the city as it is built / 在制作过程中帮忙检查"
+        - label: "Build parts of it once the starter kit is there / 入门套件推出后动手制作"

@@ -1,0 +1,36 @@
+name: "🔧 Something to put right / 问题反馈"
+description: "Something is broken, or no local would believe it / 出了故障，或者当地人觉得不对"
+title: "[Problem] "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping Code2City grow. English or Chinese, both are welcome. 欢迎参与，中英文均可填写。"
+  - type: dropdown
+    id: city
+    attributes:
+      label: "City / 城市"
+      options:
+        - "London / 伦敦"
+        - "Hong Kong / 香港"
+        - "Tokyo / 东京"
+        - "Sydney / 悉尼"
+        - "Singapore / 新加坡"
+        - "San Francisco / 旧金山"
+        - "Not tied to a city / 与城市无关"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What did you see, and what did you expect? / 你看到了什么，原本应该是什么？"
+      description: "Name the street or a building near by, and add a screenshot if you can / 请写明街道或附近的建筑，最好附上截图"
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: "Browser and computer / 浏览器和电脑"
+      placeholder: "Chrome on a MacBook"
+    validations:
+      required: false
