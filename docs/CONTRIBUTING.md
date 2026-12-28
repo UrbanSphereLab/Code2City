@@ -2,34 +2,25 @@
 
 **English** · [简体中文](CONTRIBUTING_zh.md) · [Back to Code2City](../README.md)
 
-You need not write code to take part. It helps just as much to know a street well, to spot what no local would believe, or to have an idea for something to do there.
+A city holds more detail than any one team can get right. If you know a street well, have an idea for something to do there, or have noticed something that feels wrong, you can help to make Code2City better. You do not need to write code.
 
-## Choose your way in
+## What you can contribute
 
-| You would like to add | Read | Send |
-| :-- | :-- | :-- |
-| **A new city** | [Guide](new-city.md) | [Proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml) |
-| **A way to play** | [Guide](gameplay.md) | [Proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml) |
-| **A city task** | [Guide](city-tasks.md) | [Proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml) |
-| **A scene or a place** | [Guide](scenes.md) | [Proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml) |
-| **A version of your own** | [Guide](extended-versions.md) | [Proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml) |
-| **Something to put right** | | [Report](https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml) |
+- **[A new city](new-city.md):** a district you would like to explore in the game. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)
+- **[A way to play](gameplay.md):** a new activity, or another way of getting around. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)
+- **[A city task](city-tasks.md):** an everyday errand for people and AI agents. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)
+- **[A scene or a place](scenes.md):** a shop, a market, a festival or a rainy evening. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)
+- **[A version of your own](extended-versions.md):** for teaching, for research or for another audience. [Tell us about it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)
+- **A correction:** something that is broken or does not look right. [Report it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml)
 
-Not sure yet? Half an idea is welcome in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+If your idea is not quite ready, start a conversation in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
 
-## How a proposal gets into the game
+## What happens next
 
-1. **You propose.** One form for one idea.
-2. **We talk it over.** Anybody may ask, add and improve. Local knowledge counts most.
-3. **It is accepted.** We mark the proposals that we want in the game. The label `help wanted` shows where hands are missing.
-4. **It is built.** For now, we do the building, and you make sure that the place or the idea comes out right. A starter kit for building yourself is [planned](ROADMAP.md).
-5. **It is in the game.** We credit you under the name you choose, or not at all if you prefer.
+We discuss every idea in the open, and anyone can add to it. If it fits the game, we mark it as `accepted` and agree on the details with you. For now, we do the building ourselves and ask you to look over the result, because you know the place best. Once the [starter kit](ROADMAP.md) is there, you will be able to build things yourself. When your contribution is in the game, we credit you by the name you choose, unless you would rather stay anonymous.
 
-## What every contribution needs
+## Before you send it
 
-- **It is real.** It shows what is truly there, or what people truly do there.
-- **It is yours to give.** Only your own work, or work with an open licence. Say where it comes from.
-- **It respects others.** No recognisable people, no company logos, no pictures from commercial maps or street-view services.
-- **AI may help.** Tell us, and check the result yourself.
+Please base your idea on what is really there and on what people really do there. Share only material that is your own or openly licensed, and say where it comes from. Pictures from commercial maps and street-view services cannot be used, and neither can recognisable people or real company logos. You are welcome to use AI tools: just tell us where, and check the result yourself.
 
-Please be kind to one another. Our [code of conduct](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md) applies everywhere.
+English and Chinese are both fine. Our [code of conduct](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md) applies everywhere.

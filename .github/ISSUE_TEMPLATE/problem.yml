@@ -1,5 +1,5 @@
 name: "Something to put right / 问题反馈"
-description: "Something is broken, or no local would believe it / 出了故障，或者当地人觉得不对"
+description: "Something is broken or does not look right / 出现故障，或者看起来不真实的地方"
 title: "[Problem] "
 labels: ["problem"]
 body:

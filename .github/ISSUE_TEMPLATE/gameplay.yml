@@ -1,5 +1,5 @@
 name: "A way to play / 新玩法"
-description: "Something new to do, or a new way to get about / 一件可以做的事，或一种出行方式"
+description: "A new activity, or another way of getting around / 新的活动，或另一种出行方式"
 title: "[Play] "
 labels: ["proposal", "gameplay"]
 body:
@@ -15,8 +15,8 @@ body:
   - type: textarea
     id: story
     attributes:
-      label: "Tell it as a small story / 讲成一个小故事"
-      description: "What do you do first, what then, when is it done? / 先做什么，再做什么，怎样算完成？"
+      label: "Tell it as a short story / 用一个小故事来描述"
+      description: "How does it begin, what happens, and when is it done? / 怎样开始，过程中会发生什么，什么时候算完成？"
     validations:
       required: true
   - type: input
@@ -30,7 +30,7 @@ body:
     id: more
     attributes:
       label: "Anything else / 其他"
-      description: "What can go wrong, similar games you like, sketches / 可能出的岔子、你喜欢的类似游戏、草图"
+      description: "For example possible surprises, similar games you like, or sketches / 例如可能遇到的意外、你喜欢的类似游戏，或草图"
     validations:
       required: false
   - type: checkboxes

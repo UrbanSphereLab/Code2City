@@ -1,28 +1,26 @@
-# 带来一种新玩法
+# 提议一种新玩法
 
-[English](gameplay.md) · **简体中文** · [全部指南](CONTRIBUTING_zh.md)
+[English](gameplay.md) · **简体中文** · [参与指南](CONTRIBUTING_zh.md)
 
 <p align="center">
-  <img src="../assets/skate.webp" width="49.2%" alt="在伦敦 Bedford Place 踩滑板">
-  <img src="../assets/drive.webp" width="49.2%" alt="在香港弥敦道开的士">
+  <img src="../assets/skate.webp" width="49.2%" alt="在伦敦玩滑板">
+  <img src="../assets/drive.webp" width="49.2%" alt="在香港开的士">
 </p>
 
-现在可以步行、骑车、踩滑板、开车，也可以进屋坐坐、和人交谈、帮人跑腿。新点子可以是一种出行方式，一件动手做的事，或者一件和别人一起做的事。
+现在你可以步行、骑行、玩滑板或开车，也可以走进室内、和人交谈、帮人办事。新玩法可以是另一种出行方式、一项需要动手的活动，也可以是和其他人一起做的事情。
 
-## 好点子是什么样的
+## 好玩法有哪些共同点
 
-- **有去做的理由**。当地人真的会做，而且乐在其中。
-- **有头有尾**。知道先做什么，也知道什么时候算完成。
-- **可以越做越好**。比的是时机、平衡、眼力或记性。
-- **属于这座城市**。用得上街道、店铺和人，而不是另开一个画面。
-- **操作简单**。键盘和鼠标就够了。
+它应该是当地人真正会做、也乐于做的事，并且与城市本身密切相关，会用到那里的街道、店铺和人，而不是另开一个小游戏界面。玩家清楚从哪里开始、怎样算完成，多玩几次还能越来越熟练。操作要尽量简单，只用键盘和鼠标就够了。
 
-## 把它讲成一个小故事
+## 怎样描述你的想法
 
-> *你坐渡轮过海。买一枚代币，在闸口等船，挑一个靠窗的座位，在跳板收起之前下船。*
+最简单的办法是讲一个小故事，例如：
 
-这样三四句话，比一长串功能更能让我们明白。再说说哪里可能出岔子，以及换一座城市是否也行得通。
+> 你想坐渡轮过海。先买一枚代币，在闸口等船，上船后找一个靠窗的座位，到岸时随着人群一起下船。
+
+这样几句话，往往比一长串功能说明更清楚。如果可以，也请说说过程中可能遇到什么意外，以及换一座城市是否同样可行。
 
 ---
 
-**准备好了**？[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。
+准备好了，就可以[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)。想先聊一聊，也欢迎来[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)。

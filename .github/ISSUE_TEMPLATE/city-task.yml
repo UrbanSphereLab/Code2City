@@ -1,5 +1,5 @@
 name: "A city task / 城市任务"
-description: "An errand for people and AI agents / 给人和 AI 智能体的一件差事"
+description: "An everyday errand for people and AI agents / 人和 AI 智能体都可以尝试的日常任务"
 title: "[Task] "
 labels: ["proposal", "task"]
 body:
@@ -10,7 +10,7 @@ body:
     id: goal
     attributes:
       label: "The goal / 目标"
-      description: "One or two sentences, as you would tell a friend / 一两句话，像托朋友办事那样说"
+      description: "One or two sentences, as if you were asking a friend / 一两句话，就像请朋友帮忙那样"
     validations:
       required: true
   - type: input
@@ -23,15 +23,15 @@ body:
   - type: textarea
     id: success
     attributes:
-      label: "How can one tell that it worked? / 怎样算完成？"
-      description: "Something that can be checked / 需要能够核对"
+      label: "How can we tell that it has been done? / 怎样判断已经完成？"
+      description: "For example a new item in the bag, or a place that has been reached / 例如包里多了一件物品，或者到达了某个地点"
     validations:
       required: true
   - type: textarea
     id: skills
     attributes:
-      label: "What does it call for? / 考验哪些能力？"
-      description: "Reading signs, finding the way, remembering, asking, planning … / 看招牌、认路、记忆、问人、规划……"
+      label: "What does it mainly test? / 主要考察哪些能力？"
+      description: "For example reading signs, finding the way, talking to people, memory or planning / 例如看懂招牌、辨认方向、与人交谈、记忆或规划"
     validations:
       required: false
   - type: textarea

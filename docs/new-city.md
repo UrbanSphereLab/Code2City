@@ -1,32 +1,25 @@
-# Bring a new city
+# Propose a new city
 
-**English** · [简体中文](new-city_zh.md) · [All guides](CONTRIBUTING.md)
+**English** · [简体中文](new-city_zh.md) · [How to take part](CONTRIBUTING.md)
 
-<img src="../assets/how.webp" width="100%" alt="One street in Hong Kong in three steps: lines from open data, the model that the code builds from them, and the finished city in the game">
+<img src="../assets/how.webp" width="100%" alt="One street in Hong Kong in three steps: open map data, the model that the code builds, and the finished city in the game">
 
-Code2City builds districts, not whole cities: a part of town that you can cross on foot, with a character that nobody mistakes for another.
+Each city in Code2City is really one district, small enough to explore on foot. It does not have to be large, but it should have a character of its own, so that you know at once where you are.
 
 ## What makes a good district
 
-- **It is worth a walk.** Different streets close together: a market and a quiet lane, a square and a slope.
-- **It adds something new.** Canals, city walls, a bazaar, houses on stilts: things that no district has yet.
-- **Somebody knows it well.** Best of all, you.
+The best ones are compact and varied: a few steps take you from a busy market into a quiet lane. It helps if the place brings something the game does not have yet, such as canals, a city wall, a bazaar or houses on stilts. And it helps most of all if somebody who knows the place takes part, ideally you.
 
-## Which data it needs
+## What data it needs
 
-| Data | Often found at | If it is missing |
-| :-- | :-- | :-- |
-| Streets and outlines of buildings | OpenStreetMap, the city's own maps | The district cannot be built |
-| Heights of buildings | Open 3D models, laser scans, numbers of storeys | Estimated from type and age |
-| Terrain | National mapping agencies | No loss where it is flat, but hills need it |
-| Trees, lamps, crossings | Open-data portals of cities | Placed by the customs of the place |
+Streets and building outlines are the minimum, and OpenStreetMap has them for most places. The more we know about building heights, terrain, trees and street lamps, the closer the result comes to the real place. Where something is missing, we can often work it out from the type of building and from what is usual there.
 
-The licence has to allow reuse. Commercial maps and street-view pictures are out.
+All data must be free to reuse, so commercial maps and street-view pictures cannot be used.
 
-## What only a local knows
+## What only you can tell us
 
-Which shops stand side by side. What is on the pavement in the morning. How people queue, cross the road and greet each other. What sounds like home, and what would look wrong at once. A few honest lines about this are worth as much as a data set.
+Some things are in no dataset: which shops stand side by side, what is put out on the pavement in the morning, how people queue, cross the road or greet each other. Please write down what you know. A few lines already help a great deal.
 
 ---
 
-**Ready?** [Open the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml), or talk it over first in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).

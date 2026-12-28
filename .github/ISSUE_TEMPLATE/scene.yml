@@ -1,5 +1,5 @@
 name: "A scene or a place / 场景或地点"
-description: "A room, a market, a festival, a time of day, a weather / 房间、集市、节庆、时辰或天气"
+description: "A room, a market, a festival, or a street on a rainy evening / 一个房间、一个集市、一场节日，或雨夜里的一条街"
 title: "[Scene] "
 labels: ["proposal", "scene"]
 body:
@@ -15,7 +15,7 @@ body:
   - type: textarea
     id: what
     attributes:
-      label: "What is there, and who? / 那里有什么，有谁？"
+      label: "What is it like there? / 那里是什么样子？"
     validations:
       required: true
   - type: textarea

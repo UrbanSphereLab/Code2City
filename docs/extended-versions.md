@@ -1,28 +1,19 @@
 # Make a version of your own
 
-**English** · [简体中文](extended-versions_zh.md) · [All guides](CONTRIBUTING.md)
+**English** · [简体中文](extended-versions_zh.md) · [How to take part](CONTRIBUTING.md)
 
-Code2City is meant to branch out. A version of your own takes the cities further for one purpose:
+Code2City can also be the starting point for other projects. You could design a set of tasks for a study, prepare a guided route for a class, take a street back in time or show how it might look in the future, adapt the cities to another language or audience, or set a completely new game in one of them.
 
-- **Study**: a set of tasks for a research question on people or on agents
-- **Teaching**: a district with stops and questions for a class
-- **History and future**: the same streets in another century, or after a new plan
-- **Another audience**: another language, easier controls, a quieter street
-- **A whole new game** that happens in one of the cities
+## What is possible today
 
-## Where things stand
-
-The source code is not public, so a version cannot start as a fork today. But you can tell us what you have in mind. It helps us decide what the planned starter kit has to offer, and together we can look at what is possible already.
+The source code has not been released, so you cannot fork the game yet. You can already tell us what you have in mind, though, and we will see together how far we can get. Your ideas also help us decide what the planned starter kit should offer first.
 
 ## What to tell us
 
-1. What your version is for, and who will use it.
-2. What stays as it is, and what changes.
-3. What you would need from us.
-4. What you can bring: time, people, data, skills.
+Let us know what your version is for and who will use it, what stays the same and what would change, and what you would need from us. If you already have time, people, data or experience to bring, please mention that too.
 
-Extended versions should say that they build on Code2City, and keep the credits of the map data.
+When you publish a version of your own, please say that it is based on Code2City and keep the credits for the map data.
 
 ---
 
-**Ready?** [Open the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml), or talk it over first in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).

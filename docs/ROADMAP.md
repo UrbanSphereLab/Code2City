@@ -2,13 +2,22 @@
 
 **English** · [简体中文](ROADMAP_zh.md) · [Back to Code2City](../README.md)
 
-Code2City is meant to become a collection of cities that many people build together: places to explore, and places to study how people and AI agents get along in a city. This is a direction, not a timetable.
+We want Code2City to become a growing collection of cities, where people can explore freely and researchers can study how AI agents act in realistic surroundings. These are the directions we are working towards.
 
-| | What it brings | How you can take part |
-| :-- | :-- | :-- |
-| **Now** | Six districts to explore. Proposals for cities, gameplay, tasks and scenes are open | Play, propose, report, tell us about a place you know |
-| **Next** | A first city chosen with the community. A starter kit that explains how a city is put together, with templates for tasks and scenes | Help choose the city, gather its open data, try the kit |
-| **Then** | The same tasks in several cities, to compare agents and to let people compete with them | Design tasks, bring your agent |
-| **Later** | A gallery of cities, scenes and versions made by the community | Build a city of your own, and look after it |
+## More cities
 
-What should come first? Tell us in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+Six districts are open today. We would like to choose the next one together with the community: a place with good open data, and with people who know it well. If you have one in mind, [tell us about it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml).
+
+## Tools for making your own
+
+Adding a city should not depend on us alone. We plan to offer a starter kit that explains how a city is put together and comes with templates for tasks and scenes, so that anyone can build something and share it.
+
+## The same task in different cities
+
+Asking the way can be a very different experience in Tokyo and in London. We plan to set comparable tasks in several cities, open to people and agents alike, to see how well each of them copes with a new place.
+
+## A place for what the community makes
+
+In the longer run, the cities, scenes and versions that the community creates should have a home of their own, where everybody can find them and try them out.
+
+Which of these are you looking forward to most? Tell us in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).

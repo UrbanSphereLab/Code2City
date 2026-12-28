@@ -1,25 +1,19 @@
 # Design a city task
 
-**English** · [简体中文](city-tasks_zh.md) · [All guides](CONTRIBUTING.md)
+**English** · [简体中文](city-tasks_zh.md) · [How to take part](CONTRIBUTING.md)
 
-A city task is an errand that people and AI agents can both attempt, with the same means: the screen, the keyboard and the mouse.
+A city task is an everyday errand that people and AI agents can both try, on equal terms: they see the same picture and use the same keyboard and mouse.
 
-> *Buy a second-hand book about this neighbourhood. Then find the café with a guitarist outside, and read a page there over a hot drink.*
+> Buy a second-hand book about the neighbourhood. Then find the café with the guitarist outside, order a hot drink, and read a page there.
 
-## Four things to write down
+## What to tell us
 
-1. **The goal**, in one or two sentences, as you would tell a friend.
-2. **The start**: the city, the place, and what the player has with them.
-3. **How to tell that it worked**: something that can be checked, such as a thing in the bag, a place reached, a word learnt.
-4. **What it calls for**: reading signs, finding the way, remembering, asking, planning, reacting to change.
+Start with the goal, in a sentence or two, the way you would ask a friend for a favour. Then say in which city and where the task begins, and what you carry with you. Tell us how to see that it has been done, for example because there is a new item in the bag or a certain place has been reached. Finally, say what it mainly tests: reading signs, finding the way, talking to people, memory or planning.
 
-## What makes it valuable
+## What makes a task worthwhile
 
-- **The answer lies in the city**, not in general knowledge.
-- **There is more than one way** to get there.
-- **It can travel.** The same errand in another city shows whether an ability carries over: other signs, other customs, traffic on the other side of the road.
-- **It is fair.** Someone who has never been there can solve it by looking around.
+A good task can only be solved in the city itself, not by common sense alone, and there is usually more than one way to do it. Somebody who has never been there should still manage it by looking around carefully. It becomes even more interesting when the same task works in another city: with other signs, habits and traffic rules, it shows whether a skill really carries over.
 
 ---
 
-**Ready?** [Open the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml), or talk it over first in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).

@@ -2,9 +2,9 @@
 
 [Back to Code2City](../README.md) · [返回 Code2City](README_zh.md)
 
-The cities rest on the work of those who survey, map and publish. The [credits page](https://code2city.pages.dev/credits.html) of the game names the author and licence of every single asset. The maps made from OpenStreetMap data come with the game as readable files, under the same licence, the ODbL.
+Code2City is built on data and materials that many people and institutions have made available to everyone. The [credits page](https://code2city.pages.dev/credits.html) of the game names the author and licence of every single asset. The maps made from OpenStreetMap data come with the game as readable files, under the same licence, the ODbL.
 
-这些城市离不开测绘者、制图者和数据发布者的工作。游戏的[来源与版权页](https://code2city.pages.dev/credits.html)列出了每一项素材的作者和许可。由 OpenStreetMap 数据制成的地图，以可读文件的形式随游戏提供，并沿用同一许可（ODbL）。
+Code2City 的制作，离不开许多机构和个人公开提供的数据与素材。游戏的[来源与版权页](https://code2city.pages.dev/credits.html)列出了每一项素材的作者和许可。由 OpenStreetMap 数据制成的地图以可读文件的形式随游戏提供，并沿用同一许可（ODbL）。
 
 | | |
 | :-- | :-- |

@@ -1,5 +1,5 @@
 name: "A new city / 新城市"
-description: "Propose a district that should come next / 提议下一个街区"
+description: "Propose a district to explore / 提议一个想要探索的街区"
 title: "[City] "
 labels: ["proposal", "city"]
 body:
@@ -29,8 +29,8 @@ body:
   - type: textarea
     id: local
     attributes:
-      label: "What would a local miss at once? / 少了什么，当地人会马上发现？"
-      description: "Shops, habits, sounds, plants, street furniture / 店铺、习惯、声音、植物、街道设施"
+      label: "What makes the place what it is? / 当地最有特色的是什么？"
+      description: "For example its shops, habits, sounds or plants / 例如店铺、习惯、声音或植物"
     validations:
       required: true
   - type: textarea
@@ -46,6 +46,6 @@ body:
       label: "What would you like to do? / 你愿意做什么？"
       options:
         - label: "Gather open data / 收集开放数据"
-        - label: "Answer questions as a local / 以当地人的身份回答问题"
+        - label: "Answer questions as a local / 以熟悉当地的人的身份解答问题"
         - label: "Look over the city as it is built / 在制作过程中帮忙检查"
-        - label: "Build parts of it once the starter kit is there / 入门套件推出后动手制作"
+        - label: "Build parts of it once the starter kit is there / 入门工具包推出后，参与制作"

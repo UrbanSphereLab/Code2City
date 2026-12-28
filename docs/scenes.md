@@ -1,25 +1,21 @@
-# Add a scene or a place
+# Propose a scene or a place
 
-**English** · [简体中文](scenes_zh.md) · [All guides](CONTRIBUTING.md)
+**English** · [简体中文](scenes_zh.md) · [How to take part](CONTRIBUTING.md)
 
-<img src="../assets/edit.webp" width="100%" alt="Two changes, before and after. Hong Kong, “There is no fruit market.”: a plain wall becomes a row of fruit stalls. San Francisco, “You should be able to ride the cable car.”: the player now stands on its running board">
+<img src="../assets/edit.webp" width="100%" alt="Two places before and after a change: a plain wall in Hong Kong becomes a fruit market, and a cable car in San Francisco can be ridden">
 
-A scene makes a corner of a city come alive: a room behind a door, a market on a square, a festival, another time of day, a change in the weather.
+A scene brings one corner of a city to life. It can be a room, a market or a festival, or simply a street in the early morning, late at night or in the rain.
 
-## What we would like to know
+## What to tell us
 
-- **Where it is.** The street and the house, or the kind of place if there are many.
-- **What stands there.** The ten things you would notice first.
-- **Who is there,** and what they are doing.
-- **How it feels.** Light, sounds, what is under your feet.
-- **What you can do there.** Look, buy, sit, talk, help.
+Begin with where it is, down to the street if you can. If it is a kind of place that exists everywhere, describe what it usually looks like. Then tell us what you notice first, who is there and what they are doing, and how the light and the sounds feel. Finally, say what a player could do there: look around, buy something, sit down for a while or talk to someone.
 
-Your own photographs and sketches help a lot. Leave out faces, number plates and company logos.
+Your own photos and sketches are a great help. Please leave out faces, number plates and company logos.
 
-## Ideas we would love to see
+## A few examples
 
-A laundrette at night · a railway arch with a workshop · a school at the end of the day · a temple fair · the first rain after a dry month · a rooftop garden
+A launderette late at night, a workshop under a railway arch, a school gate at the end of the day, a temple fair, a garden on a roof: these are the kinds of scenes we would love to see.
 
 ---
 
-**Ready?** [Open the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml), or talk it over first in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).

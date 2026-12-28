@@ -1,28 +1,26 @@
-# Bring a new way to play
+# Propose a way to play
 
-**English** · [简体中文](gameplay_zh.md) · [All guides](CONTRIBUTING.md)
+**English** · [简体中文](gameplay_zh.md) · [How to take part](CONTRIBUTING.md)
 
 <p align="center">
-  <img src="../assets/skate.webp" width="49.2%" alt="On a skateboard along Bedford Place in London">
-  <img src="../assets/drive.webp" width="49.2%" alt="In a taxi on Nathan Road in Hong Kong">
+  <img src="../assets/skate.webp" width="49.2%" alt="On a skateboard in London">
+  <img src="../assets/drive.webp" width="49.2%" alt="In a taxi in Hong Kong">
 </p>
 
-So far you can walk, cycle, skate and drive, go into rooms, talk to people and run errands. A new idea can be a way of moving, something to do with your hands, or something to do with others.
+At the moment you can walk, cycle, skate or drive, step indoors, talk to people and run errands for them. A new idea might be another way of getting around, something to do with your hands, or something to do together with others.
 
-## What a good idea has
+## What good ideas have in common
 
-- **A reason to do it.** People there really do it, and enjoy it.
-- **A beginning and an end.** You know what to do first, and when it is done.
-- **Something to get better at.** Timing, balance, a good eye, a good memory.
-- **A place in the city.** It uses the streets, the shops and the people instead of a separate screen.
-- **Simple controls.** Keyboard and mouse are enough.
+They are things that people in the city really do, and enjoy. They belong to the place: they use its streets, shops and people instead of opening a separate mini-game. It is clear how to start and when you are done, and there is something to get better at. A keyboard and a mouse are all they need.
 
-## Tell it as a small story
+## How to describe yours
 
-> *You take the ferry across the harbour. You buy a token, wait at the gate, choose a seat by the window, and step off before the ramp goes up.*
+The easiest way is to tell it as a short story, for example:
 
-Three or four sentences like these show us more than a list of features. Add what can go wrong, and whether it would also work in another city.
+> You want to cross the harbour by ferry. You buy a token, wait at the gate, find a seat by the window, and walk off with the crowd on the other side.
+
+A few sentences like these tell us more than a list of features. If you can, add what might go wrong along the way, and whether the idea would work in another city too.
 
 ---
 
-**Ready?** [Open the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml), or talk it over first in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).

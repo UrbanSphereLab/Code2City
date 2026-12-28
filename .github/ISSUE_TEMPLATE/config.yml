@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: "Discussions / 讨论区"
     url: https://github.com/UrbanSphereLab/Code2City/discussions
-    about: "Questions, half-formed ideas, things you found or made / 提问、初步的想法、你的发现和作品"
+    about: "Ask a question, share screenshots, or talk through an idea / 提问、分享截图，或聊聊你的想法"
   - name: "Play / 开始游戏"
     url: https://code2city.pages.dev/
-    about: "Explore the six cities in your browser / 打开浏览器，探索六座城市"
+    about: "Explore six cities in your browser / 在浏览器里探索六座城市"

@@ -1,5 +1,5 @@
 name: "A version of your own / 自己的版本"
-description: "For a study, a class, another audience, a new game / 用于研究、教学、其他人群或新的游戏"
+description: "For research, for teaching, for another audience, or a new game / 用于研究、教学、其他人群，或一个新的游戏"
 title: "[Version] "
 labels: ["proposal", "extended version"]
 body:
@@ -9,13 +9,13 @@ body:
   - type: textarea
     id: purpose
     attributes:
-      label: "What is it for, and for whom? / 用来做什么，给谁用？"
+      label: "What is it for, and who will use it? / 用来做什么，面向哪些人？"
     validations:
       required: true
   - type: textarea
     id: changes
     attributes:
-      label: "What stays, what changes? / 哪些不变，哪些要改？"
+      label: "What stays the same, and what changes? / 哪些保持不变，哪些需要修改？"
     validations:
       required: true
   - type: textarea
@@ -27,6 +27,6 @@ body:
   - type: textarea
     id: bring
     attributes:
-      label: "What can you bring? / 你能投入什么？"
+      label: "What can you bring to it? / 你可以投入哪些资源？"
     validations:
       required: false
