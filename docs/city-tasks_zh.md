@@ -1,8 +1,8 @@
 # 设计一个城市任务
 
-[English](city-tasks.md) · **简体中文** · [全部指南](../CONTRIBUTING_zh.md)
+[English](city-tasks.md) · **简体中文** · [全部指南](CONTRIBUTING_zh.md)
 
-城市任务是一件差事，人和 AI 智能体都可以尝试，用的手段也一样：屏幕、键盘和鼠标。
+城市任务是一件差事，人和 AI 智能体都可以尝试，条件也一样：屏幕、键盘和鼠标。
 
 > *买一本讲这一带的旧书，再找到门口有吉他手的那家咖啡馆，在那里喝着热饮读上一页。*
 
@@ -15,11 +15,11 @@
 
 ## 什么样的任务有价值
 
-- **答案在城市里**，不靠常识就能猜到。
-- **走法不止一种。**
-- **可以换地方。** 同一件差事放到另一座城市，就能看出本领是否还管用：招牌不同，习惯不同，车也可能靠另一侧行驶。
-- **公平。** 从没去过的人，四处看看也能完成。
+- **答案在城市里**，光靠常识猜不出来。
+- **走法不止一种**。
+- **可以换地方**。同一件差事放到另一座城市，就能看出本领是否还管用：招牌不同，习惯不同，车也可能靠另一侧行驶。
+- **公平**。从没去过的人，四处看看也能完成。
 
 ---
 
-**准备好了？** [填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。
+**准备好了**？[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。

@@ -1,6 +1,6 @@
 # Design a city task
 
-**English** · [简体中文](city-tasks_zh.md) · [All guides](../CONTRIBUTING.md)
+**English** · [简体中文](city-tasks_zh.md) · [All guides](CONTRIBUTING.md)
 
 A city task is an errand that people and AI agents can both attempt, with the same means: the screen, the keyboard and the mouse.
 

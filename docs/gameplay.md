@@ -1,10 +1,13 @@
 # Bring a new way to play
 
-**English** · [简体中文](gameplay_zh.md) · [All guides](../CONTRIBUTING.md)
+**English** · [简体中文](gameplay_zh.md) · [All guides](CONTRIBUTING.md)
 
-<table><tr><td width="50%"><img src="../assets/skate.webp" width="100%" alt="Skateboarding in London"></td><td width="50%"><img src="../assets/drive.webp" width="100%" alt="Driving a taxi in Hong Kong"></td></tr></table>
+<p align="center">
+  <img src="../assets/skate.webp" width="49.2%" alt="On a skateboard along Bedford Place in London">
+  <img src="../assets/drive.webp" width="49.2%" alt="In a taxi on Nathan Road in Hong Kong">
+</p>
 
-There are four ways to get about so far, along with rooms to enter, people to talk to and errands to run. A new idea can be a way of moving, something to do with your hands, or something to do with others.
+So far you can walk, cycle, skate and drive, go into rooms, talk to people and run errands. A new idea can be a way of moving, something to do with your hands, or something to do with others.
 
 ## What a good idea has
 

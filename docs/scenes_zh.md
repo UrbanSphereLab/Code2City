@@ -1,18 +1,18 @@
 # 增添一处场景或地点
 
-[English](scenes.md) · **简体中文** · [全部指南](../CONTRIBUTING_zh.md)
+[English](scenes.md) · **简体中文** · [全部指南](CONTRIBUTING_zh.md)
 
-![游戏里的香港](../assets/hongkong.jpg)
+<img src="../assets/edit.webp" width="100%" alt="两处修改前后的对比。香港，“这里没有水果市场”：一面普通的墙变成了一排水果摊。旧金山，“应该能坐上缆车”：玩家站上了缆车的踏板">
 
-一处场景能让城市的一角活起来：门后的一个房间，广场上的集市，一次节庆，另一个时辰，另一种天气。
+一处场景能让城市的一角活起来：门后的一个房间，广场上的集市，一场节庆，清晨或深夜，晴天或雨天。
 
 ## 我们想知道的
 
-- **在哪里。** 具体的街道和门牌；如果到处都有，说说是哪一类地方。
-- **有什么。** 你最先注意到的十样东西。
+- **在哪里**。具体的街道和门牌；如果到处都有，说说是哪一类地方。
+- **有什么**。你最先注意到的十样东西。
 - **有谁在**，他们在做什么。
-- **什么感觉。** 光线、声音、脚下踩着什么。
-- **能做什么。** 看、买、坐、聊、帮忙。
+- **什么感觉**。光线、声音、脚下踩着什么。
+- **能做什么**。看、买、坐、聊、帮忙。
 
 自己拍的照片和画的草图很有帮助。请避开人脸、车牌和公司标志。
 
@@ -22,4 +22,4 @@
 
 ---
 
-**准备好了？** [填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。
+**准备好了**？[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。

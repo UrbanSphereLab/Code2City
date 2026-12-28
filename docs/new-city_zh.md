@@ -1,16 +1,16 @@
 # 带来一座新城市
 
-[English](new-city.md) · **简体中文** · [全部指南](../CONTRIBUTING_zh.md)
+[English](new-city.md) · **简体中文** · [全部指南](CONTRIBUTING_zh.md)
 
-![游戏里的新加坡](../assets/singapore.jpg)
+<img src="../assets/how.webp" width="100%" alt="香港一条街的三个阶段：开放数据画出的线条，代码搭出的模型，游戏里的城市">
 
 Code2City 做的是街区，不是整座城市：一片走着就能逛完、个性鲜明、不会与别处混淆的地方。
 
 ## 什么样的街区合适
 
-- **值得走一走。** 不同的街道离得很近：集市旁边有安静的小巷，广场尽头是一段斜坡。
-- **带来新东西。** 运河、台阶、骑楼、电车、庭院，都是现有街区还没有的。
-- **有人熟悉它。** 最好就是你。
+- **值得走一走**。不同的街道离得很近：集市旁边有安静的小巷，广场尽头是一段斜坡。
+- **带来新东西**。运河、城墙、巴扎、吊脚楼，都是现有街区还没有的。
+- **有人熟悉它**。最好就是你。
 
 ## 需要哪些数据
 
@@ -29,4 +29,4 @@ Code2City 做的是街区，不是整座城市：一片走着就能逛完、个�
 
 ---
 
-**准备好了？** [填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。
+**准备好了**？[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。

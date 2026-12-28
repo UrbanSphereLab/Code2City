@@ -1,8 +1,8 @@
 # 做一个自己的版本
 
-[English](extended-versions.md) · **简体中文** · [全部指南](../CONTRIBUTING_zh.md)
+[English](extended-versions.md) · **简体中文** · [全部指南](CONTRIBUTING_zh.md)
 
-Code2City 希望长出许多分支。你自己的版本，可以让这些城市为某个目的再走远一步：
+Code2City 欢迎各种分支。你可以为某个用途，在这些城市的基础上做一个自己的版本：
 
 - **研究**：围绕人或智能体的某个问题，设计一组任务
 - **教学**：为一堂课准备的街区，沿途有站点和提问
@@ -25,4 +25,4 @@ Code2City 希望长出许多分支。你自己的版本，可以让这些城市�
 
 ---
 
-**准备好了？** [填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。
+**准备好了**？[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)，也可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。

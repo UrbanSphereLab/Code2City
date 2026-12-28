@@ -1,15 +1,15 @@
 # Bring a new city
 
-**English** · [简体中文](new-city_zh.md) · [All guides](../CONTRIBUTING.md)
+**English** · [简体中文](new-city_zh.md) · [All guides](CONTRIBUTING.md)
 
-![Singapore in the game](../assets/singapore.jpg)
+<img src="../assets/how.webp" width="100%" alt="One street in Hong Kong in three steps: lines from open data, the model that the code builds from them, and the finished city in the game">
 
 Code2City builds districts, not whole cities: a part of town that you can cross on foot, with a character that nobody mistakes for another.
 
 ## What makes a good district
 
 - **It is worth a walk.** Different streets close together: a market and a quiet lane, a square and a slope.
-- **It adds something new.** Canals, stairs, arcades, trams, courtyards: things that no district has yet.
+- **It adds something new.** Canals, city walls, a bazaar, houses on stilts: things that no district has yet.
 - **Somebody knows it well.** Best of all, you.
 
 ## Which data it needs
@@ -18,7 +18,7 @@ Code2City builds districts, not whole cities: a part of town that you can cross 
 | :-- | :-- | :-- |
 | Streets and outlines of buildings | OpenStreetMap, the city's own maps | The district cannot be built |
 | Heights of buildings | Open 3D models, laser scans, numbers of storeys | Estimated from type and age |
-| Terrain | National mapping agencies | Fine for flat places, a must for hills |
+| Terrain | National mapping agencies | No loss where it is flat, but hills need it |
 | Trees, lamps, crossings | Open-data portals of cities | Placed by the customs of the place |
 
 The licence has to allow reuse. Commercial maps and street-view pictures are out.

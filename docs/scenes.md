@@ -1,10 +1,10 @@
 # Add a scene or a place
 
-**English** · [简体中文](scenes_zh.md) · [All guides](../CONTRIBUTING.md)
+**English** · [简体中文](scenes_zh.md) · [All guides](CONTRIBUTING.md)
 
-![Hong Kong in the game](../assets/hongkong.jpg)
+<img src="../assets/edit.webp" width="100%" alt="Two changes, before and after. Hong Kong, “There is no fruit market.”: a plain wall becomes a row of fruit stalls. San Francisco, “You should be able to ride the cable car.”: the player now stands on its running board">
 
-A scene makes a corner of a city come alive: a room behind a door, a market on a square, a festival, another time of day, another weather.
+A scene makes a corner of a city come alive: a room behind a door, a market on a square, a festival, another time of day, a change in the weather.
 
 ## What we would like to know
 

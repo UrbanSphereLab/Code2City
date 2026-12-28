@@ -1,6 +1,6 @@
 # Make a version of your own
 
-**English** · [简体中文](extended-versions_zh.md) · [All guides](../CONTRIBUTING.md)
+**English** · [简体中文](extended-versions_zh.md) · [All guides](CONTRIBUTING.md)
 
 Code2City is meant to branch out. A version of your own takes the cities further for one purpose:
 
@@ -12,7 +12,7 @@ Code2City is meant to branch out. A version of your own takes the cities further
 
 ## Where things stand
 
-The source code is not public, so a version cannot be started as a fork today. What you can do now is tell us what you have in mind. It helps us decide what the planned starter kit has to offer, and we can look together at what is possible already.
+The source code is not public, so a version cannot start as a fork today. But you can tell us what you have in mind. It helps us decide what the planned starter kit has to offer, and together we can look at what is possible already.
 
 ## What to tell us
 
