@@ -17,7 +17,7 @@ Early ideas have their place in the [discussions](https://github.com/UrbanSphere
 
 ## What happens next
 
-We discuss every idea in the open, and anyone can add to it. If it fits the game, we mark it as `accepted` and agree on the details with you. For now, we do the building ourselves and ask you to look over the result, because you know the place best. Once the [starter kit](ROADMAP.md) is there, you will be able to build things yourself. When your contribution is in the game, we credit you by the name you choose, unless you would rather stay anonymous.
+We discuss every idea in the open, and anyone can add to it. What matters to us is whether it fits the game, whether it is true to the place, whether the material may be used, and whether it can be looked after in the long run. Once we decide to go ahead, we mark it as `accepted` and agree on the details with you. If we decide against it, we explain why. For now, we do the building ourselves and ask you to look over the result, because you know the place best. Once the [starter kit](ROADMAP.md) is there, you will be able to build things yourself. When your contribution is in the game, we credit you by the name you choose, unless you would rather stay anonymous.
 
 ## Before you send it
 
