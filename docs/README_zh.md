@@ -13,6 +13,10 @@
 
 **Code2City 换了一种做法：把城市写成代码。** 编码智能体从开放地图数据出发，编写能够生成整片街区的程序。程序运行后，真实的街道、建筑和人流就出现在浏览器里，你可以走进去自由探索。据我们所知，这是首个由编码智能体构建可探索真实城市的完整系统。
 
+https://github.com/user-attachments/assets/b3e86511-709e-453c-a657-673b5ee510e8
+
+<p align="center"><sub>宣传片高清版：<a href="https://github.com/UrbanSphereLab/Code2City/raw/main/assets/code2city-film.mp4">下载</a>（片中文字为英文）</sub></p>
+
 ## 从地图到城市
 
 开放数据告诉我们街道、建筑和树木的位置。智能体在此基础上编写代码，补全街区的外观、细节和日常活动。完成之后，再由另一批智能体逐处检查，指出与真实街区不符的地方。
