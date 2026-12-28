@@ -30,7 +30,7 @@ Open data tells us where the streets, buildings and trees are. From there, agent
   <a href="https://code2city.pages.dev/?city=sanfrancisco"><img src="assets/city-sanfrancisco.webp" width="32.6%" alt="San Francisco, Russian Hill: a cable car in Hyde Street"></a>
 </p>
 
-The approach is not limited to these six. Wherever there is enough open data, another city can follow, and the rings on the map mark a few promising places. Is there a district you would like to see? [Tell us about it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml).
+The approach is not limited to these six. Wherever there is enough open data, another city can follow. The rings on the map mark a few promising places, and the next one is [open to proposals](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml).
 
 <p align="center"><a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="assets/world.webp" width="100%" alt="World map with the six cities in the game: London, Hong Kong, Tokyo, Sydney, Singapore and San Francisco. Rings mark places that could follow, from Montréal to Cape Town"></a></p>
 
@@ -59,7 +59,7 @@ Signs, customs and traffic rules also differ from city to city, so the same task
 
 ## Build with us
 
-Every city, scene and activity in Code2City stands on its own, so there is always room for more. Bring a district you love, design something new to do, or simply point out a mistake. You do not need to write code.
+Every city, scene and activity in Code2City stands on its own, so the collection can keep growing together with its community.
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="assets/add-city.webp" width="32.6%" alt="Propose a new city"></a>
@@ -70,13 +70,13 @@ Every city, scene and activity in Code2City stands on its own, so there is alway
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml"><img src="assets/add-fix.webp" width="32.6%" alt="Report something to put right"></a>
 </p>
 
-Click a picture to send us your idea. The [guide to taking part](docs/CONTRIBUTING.md) explains what each one needs and what happens next.
+The [guide to taking part](docs/CONTRIBUTING.md) describes what each kind of contribution needs, and how it finds its way into the game.
 
 This repository is a place for ideas and discussion, and does not contain the source code of the game. As a next step, we want to choose a new city together with the community and gradually open up the tools and templates for making cities, tasks and scenes. You can read more in the [roadmap](docs/ROADMAP.md).
 
 ## Community
 
-Come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions) to ask questions, share screenshots or talk through an idea. If something is broken or you have a concrete suggestion, please [open an issue](https://github.com/UrbanSphereLab/Code2City/issues/new/choose). English and Chinese are both fine.
+Questions, screenshots and ideas are welcome in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions), in English or Chinese. Problems and concrete suggestions have their place in the [issues](https://github.com/UrbanSphereLab/Code2City/issues/new/choose).
 
 <!-- WECHAT (show when the picture is there)
 <p>

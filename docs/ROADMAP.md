@@ -6,7 +6,7 @@ We want Code2City to become a growing collection of cities, where people can exp
 
 ## More cities
 
-Six districts are open today. We would like to choose the next one together with the community: a place with good open data, and with people who know it well. If you have one in mind, [tell us about it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml).
+Six districts are open today. The next one will be chosen together with the community: a place with good open data, and with people who know it well. [Proposals](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml) are already open.
 
 ## Tools for making your own
 
@@ -19,5 +19,3 @@ Asking the way can be a very different experience in Tokyo and in London. We pla
 ## A place for what the community makes
 
 In the longer run, the cities, scenes and versions that the community creates should have a home of their own, where everybody can find them and try them out.
-
-Which of these are you looking forward to most? Tell us in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).

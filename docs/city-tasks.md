@@ -6,7 +6,7 @@ A city task is an everyday errand that people and AI agents can both try, on equ
 
 > Buy a second-hand book about the neighbourhood. Then find the café with the guitarist outside, order a hot drink, and read a page there.
 
-## What to tell us
+## What a proposal includes
 
 Start with the goal, in a sentence or two, the way you would ask a friend for a favour. Then say in which city and where the task begins, and what you carry with you. Tell us how to see that it has been done, for example because there is a new item in the bag or a certain place has been reached. Finally, say what it mainly tests: reading signs, finding the way, talking to people, memory or planning.
 
@@ -16,4 +16,4 @@ A good task can only be solved in the city itself, not by common sense alone, an
 
 ---
 
-When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+**[Submit a proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)** · [Discussions](https://github.com/UrbanSphereLab/Code2City/discussions)

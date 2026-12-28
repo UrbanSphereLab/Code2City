@@ -6,7 +6,7 @@
 
 > 买一本介绍这一带的旧书，然后找到门口有吉他手的咖啡馆，点一杯热饮，坐下来读上一页。
 
-## 请告诉我们
+## 提议包括哪些内容
 
 先用一两句话写下任务目标，就像请朋友帮忙那样。然后说明任务从哪座城市、哪个位置开始，出发时身上带着什么。接着说说怎样判断任务已经完成，例如包里多了一件物品，或者到达了某个地点。最后，请写明它主要考察什么能力，比如看懂招牌、辨认方向、与人交谈、记忆或规划。
 
@@ -16,4 +16,4 @@
 
 ---
 
-准备好了，就可以[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)。想先聊一聊，也欢迎来[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)。
+**[提交提议](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)** · [讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)

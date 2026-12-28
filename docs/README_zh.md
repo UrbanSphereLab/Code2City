@@ -30,7 +30,7 @@
   <a href="https://code2city.pages.dev/?city=sanfrancisco"><img src="../assets/city-sanfrancisco.webp" width="32.6%" alt="旧金山，俄罗斯山：Hyde Street 上的缆车"></a>
 </p>
 
-这套方法并不局限于这六座城市。只要有足够的开放数据，就可以继续扩展，地图上的圆环标出了一些有潜力的城市。如果你有想看到的街区，[欢迎告诉我们](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)。
+这套方法并不局限于这六座城市。只要有足够的开放数据，就可以继续扩展。地图上的圆环标出了一些有潜力的城市，下一座选在哪里，[欢迎提议](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)。
 
 <p align="center"><a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="../assets/world.webp" width="100%" alt="世界地图：伦敦、香港、东京、悉尼、新加坡和旧金山已在游戏中；圆环标出以后可以加入的地方，从蒙特利尔到开普敦"></a></p>
 
@@ -59,7 +59,7 @@
 
 ## 参与共创
 
-Code2City 的每座城市、每个场景和每种玩法都相对独立，可以不断增加。你可以推荐一片熟悉的街区，设计一种新玩法，哪怕只是指出一处错误，也很有帮助。不会写代码也没关系。
+Code2City 的每座城市、每个场景和每种玩法都相对独立，因此可以与社区一起不断扩展。
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="../assets/add-city.webp" width="32.6%" alt="提议一座新城市"></a>
@@ -70,13 +70,13 @@ Code2City 的每座城市、每个场景和每种玩法都相对独立，可以�
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml"><img src="../assets/add-fix.webp" width="32.6%" alt="反馈需要改正的地方"></a>
 </p>
 
-点击图片即可提交想法：[新城市](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml) · [新玩法](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml) · [城市任务](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml) · [场景与地点](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml) · [自己的版本](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml) · [问题反馈](https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml)。每一类需要准备什么、提交之后如何进行，可以看看[参与指南](CONTRIBUTING_zh.md)。
+每一类贡献需要准备什么、怎样进入游戏，[参与指南](CONTRIBUTING_zh.md)里都有说明。
 
 这个仓库用于收集想法和交流讨论，不包含游戏源代码。接下来，我们会和社区一起选出下一座城市，并逐步开放制作城市、任务和场景的工具与模板，更多计划见[路线图](ROADMAP_zh.md)。
 
 ## 社区
 
-欢迎到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)提问、分享截图，或者聊聊你的想法。如果遇到问题，或者已经有具体的建议，可以直接[提交 Issue](https://github.com/UrbanSphereLab/Code2City/issues/new/choose)。中英文均可。
+提问、分享截图和交流想法，都可以在[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)进行，中英文均可。遇到问题或有具体建议，请提交到 [Issues](https://github.com/UrbanSphereLab/Code2City/issues/new/choose)。
 
 <!-- WECHAT（有了二维码图片后显示）
 <p>

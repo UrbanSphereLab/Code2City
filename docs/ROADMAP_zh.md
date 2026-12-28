@@ -6,7 +6,7 @@
 
 ## 更多城市
 
-目前有六个街区可以探索。下一座城市，我们想和社区一起来选：那里最好有丰富的开放数据，也有熟悉它的人。如果你心里已经有了答案，[欢迎告诉我们](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)。
+目前有六个街区可以探索。下一座城市将与社区一起选出，它最好有丰富的开放数据，也有熟悉当地的人参与。[征集](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)已经开始。
 
 ## 人人都能使用的制作工具
 
@@ -19,5 +19,3 @@
 ## 社区作品的展示空间
 
 从更长远来看，我们希望为社区创作的城市、场景和版本提供一个专门的展示空间，让所有人都能找到它们，并亲自体验。
-
-你最期待哪一项？欢迎到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)告诉我们。

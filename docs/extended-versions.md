@@ -6,9 +6,9 @@ Code2City can also be the starting point for other projects. You could design a 
 
 ## What is possible today
 
-The source code has not been released, so you cannot fork the game yet. You can already tell us what you have in mind, though, and we will see together how far we can get. Your ideas also help us decide what the planned starter kit should offer first.
+The source code has not been released, so the game cannot be forked yet. Proposals are already open, and they help to decide what the planned starter kit will offer first.
 
-## What to tell us
+## What a proposal includes
 
 Let us know what your version is for and who will use it, what stays the same and what would change, and what you would need from us. If you already have time, people, data or experience to bring, please mention that too.
 
@@ -16,4 +16,4 @@ When you publish a version of your own, please say that it is based on Code2City
 
 ---
 
-When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+**[Submit a proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)** · [Discussions](https://github.com/UrbanSphereLab/Code2City/discussions)

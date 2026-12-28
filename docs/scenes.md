@@ -6,7 +6,7 @@
 
 A scene brings one corner of a city to life. It can be a room, a market or a festival, or simply a street in the early morning, late at night or in the rain.
 
-## What to tell us
+## What a proposal includes
 
 Begin with where it is, down to the street if you can. If it is a kind of place that exists everywhere, describe what it usually looks like. Then tell us what you notice first, who is there and what they are doing, and how the light and the sounds feel. Finally, say what a player could do there: look around, buy something, sit down for a while or talk to someone.
 
@@ -18,4 +18,4 @@ A launderette late at night, a workshop under a railway arch, a school gate at t
 
 ---
 
-When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+**[Submit a proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)** · [Discussions](https://github.com/UrbanSphereLab/Code2City/discussions)

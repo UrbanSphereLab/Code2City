@@ -6,7 +6,7 @@
 
 一处好的场景，能让城市的一角变得生动。它可以是一个房间、一个集市或一场节日活动，也可以只是清晨、深夜或雨天里的一条街道。
 
-## 请告诉我们
+## 提议包括哪些内容
 
 请先说明它在哪里，最好具体到街道。如果这类地方随处可见，描述一下它通常的样子就好。接着写下你最先注意到什么，那里有哪些人、他们在做什么，光线和声音又给人怎样的感觉。最后，说说玩家在那里可以做些什么，比如四处看看、买点东西、坐下来休息，或者和人聊聊天。
 
@@ -18,4 +18,4 @@
 
 ---
 
-准备好了，就可以[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)。想先聊一聊，也欢迎来[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)。
+**[提交提议](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)** · [讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)

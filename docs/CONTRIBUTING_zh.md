@@ -1,8 +1,8 @@
-# 一起建设 Code2City
+# 参与 Code2City 共创
 
 [English](CONTRIBUTING.md) · **简体中文** · [返回 Code2City](README_zh.md)
 
-一座城市的细节太过丰富，单靠一个团队很难全部做好。如果你熟悉某条街道，想到了有意思的玩法，或者发现哪里不太对劲，都可以帮助 Code2City 变得更好，不会写代码也没关系。
+一座城市的细节极为丰富，单靠一个团队很难全部呈现。因此，Code2City 会与社区一起成长：有人熟悉当地，有人设计新的玩法，也有人在它的基础上开展自己的工作。
 
 ## 你可以贡献什么
 
@@ -10,14 +10,14 @@
 - **[新玩法](gameplay_zh.md)**：新的活动，或另一种出行方式。[提交想法](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)
 - **[城市任务](city-tasks_zh.md)**：人和 AI 智能体都可以尝试的日常任务。[提交想法](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)
 - **[场景与地点](scenes_zh.md)**：一家店、一个集市、一场节日，或者一个下雨的夜晚。[提交想法](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)
-- **[自己的版本](extended-versions_zh.md)**：用于教学、研究，或面向其他人群。[告诉我们](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)
+- **[自己的版本](extended-versions_zh.md)**：用于教学、研究，或面向其他人群。[提交想法](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)
 - **问题反馈**：出现故障，或者看起来不真实的地方。[反馈问题](https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml)
 
-想法还不成熟也没关系，可以先到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)聊聊。
+还在构思中的想法，可以先在[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)交流。
 
 ## 提交之后
 
-每个想法都会公开讨论，任何人都可以补充。如果适合加入游戏，我们会将它标记为 `accepted`（已采纳），并与你商定细节。目前由我们负责制作，完成后会请你帮忙确认，因为你最了解那个地方。等[入门工具包](ROADMAP_zh.md)推出后，你也可以自己动手制作。内容上线时，我们会按你希望的名字署名；如果不想公开姓名，也可以告诉我们。
+每个想法都会公开讨论，任何人都可以补充。如果适合加入游戏，我们会将它标记为 `accepted`（已采纳），并与你商定细节。目前由我们负责制作，完成后会请你帮忙确认，因为你最了解那个地方。等[入门工具包](ROADMAP_zh.md)推出后，你也可以自己动手制作。内容上线时，我们会按你希望的名字署名，也可以匿名。
 
 ## 提交之前
 

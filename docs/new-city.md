@@ -8,7 +8,7 @@ Each city in Code2City is really one district, small enough to explore on foot. 
 
 ## What makes a good district
 
-The best ones are compact and varied: a few steps take you from a busy market into a quiet lane. It helps if the place brings something the game does not have yet, such as canals, a city wall, a bazaar or houses on stilts. And it helps most of all if somebody who knows the place takes part, ideally you.
+The best ones are compact and varied: a few steps take you from a busy market into a quiet lane. It helps if the place brings something the game does not have yet, such as canals, a city wall, a bazaar or houses on stilts. And it helps most of all if somebody who knows the place takes part.
 
 ## What data it needs
 
@@ -16,10 +16,10 @@ Streets and building outlines are the minimum, and OpenStreetMap has them for mo
 
 All data must be free to reuse, so commercial maps and street-view pictures cannot be used.
 
-## What only you can tell us
+## What only locals know
 
-Some things are in no dataset: which shops stand side by side, what is put out on the pavement in the morning, how people queue, cross the road or greet each other. Please write down what you know. A few lines already help a great deal.
+Some things are in no dataset: which shops stand side by side, what is put out on the pavement in the morning, how people queue, cross the road or greet each other. Details like these make a district convincing, and they can only come from people who know it.
 
 ---
 
-When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+**[Submit a proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml)** · [Discussions](https://github.com/UrbanSphereLab/Code2City/discussions)

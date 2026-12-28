@@ -23,4 +23,4 @@
 
 ---
 
-准备好了，就可以[填写表单](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)。想先聊一聊，也欢迎来[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)。
+**[提交提议](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)** · [讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)

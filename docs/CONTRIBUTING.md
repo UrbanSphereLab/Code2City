@@ -2,7 +2,7 @@
 
 **English** · [简体中文](CONTRIBUTING_zh.md) · [Back to Code2City](../README.md)
 
-A city holds more detail than any one team can get right. If you know a street well, have an idea for something to do there, or have noticed something that feels wrong, you can help to make Code2City better. You do not need to write code.
+A city holds more detail than any one team could ever capture. Code2City therefore grows with its community: with people who know a place, who design something new to do there, or who build on it for work of their own.
 
 ## What you can contribute
 
@@ -10,10 +10,10 @@ A city holds more detail than any one team can get right. If you know a street w
 - **[A way to play](gameplay.md):** a new activity, or another way of getting around. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)
 - **[A city task](city-tasks.md):** an everyday errand for people and AI agents. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml)
 - **[A scene or a place](scenes.md):** a shop, a market, a festival or a rainy evening. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml)
-- **[A version of your own](extended-versions.md):** for teaching, for research or for another audience. [Tell us about it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)
+- **[A version of your own](extended-versions.md):** for teaching, for research or for another audience. [Propose it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml)
 - **A correction:** something that is broken or does not look right. [Report it](https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml)
 
-If your idea is not quite ready, start a conversation in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+Early ideas have their place in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
 
 ## What happens next
 

@@ -23,4 +23,4 @@ A few sentences like these tell us more than a list of features. If you can, add
 
 ---
 
-When you are ready, [fill in the form](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml). If you would rather talk it over first, come to the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+**[Submit a proposal](https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml)** · [Discussions](https://github.com/UrbanSphereLab/Code2City/discussions)
