@@ -59,7 +59,7 @@ Signs, customs and traffic rules also differ from city to city, so the same task
 
 ## Build with us
 
-Every city, scene and activity in Code2City stands on its own, so the collection can keep growing together with its community.
+Code2City grows with its community. Bring a city you know, a new way to play, a task or a scene, or create a version of your own.
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="assets/add-city.webp" width="32.6%" alt="Propose a new city"></a>
