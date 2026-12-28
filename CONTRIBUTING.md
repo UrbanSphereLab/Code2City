@@ -19,11 +19,6 @@ Not sure yet? Begin in the [discussions](https://github.com/UrbanSphereLab/Code2
 
 ## How a proposal becomes part of a city
 
-```mermaid
-flowchart LR
-  A[Proposal] --> B[Talked over in the open] --> C[Accepted] --> D[Built] --> E[In the game]
-```
-
 1. **Proposal.** Fill in one form for one idea.
 2. **Talk.** Everybody may ask, add and improve. Local knowledge counts most.
 3. **Accepted.** A maintainer marks what we want to have in the game. The label `help wanted` shows where hands are missing.
